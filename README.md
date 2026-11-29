@@ -1,70 +1,75 @@
-# 📱 Social Media Engagement & Viral Content Predictor
+# Multi-Platform Social Media Engagement Prediction Platform
 
-A digital marketing analytics and viral engagement prediction application built with Python and Streamlit. This project analyzes 10,000 multi-platform social media posts across Instagram, TikTok, LinkedIn, Twitter/X, and Facebook to model how audience sentiment, emotional framing, and platform dynamics drive content virality.
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sohailahmed-bsrh-social-media-engagement-prediction-app-qyaozy.streamlit.app/)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+[![Status: Production](https://img.shields.io/badge/Status-Production%20Live-brightgreen.svg)](https://sohailahmed-bsrh-social-media-engagement-prediction-app-qyaozy.streamlit.app/)
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+## Executive Overview
+A predictive marketing analytics platform modeling audience engagement dynamics across Instagram, YouTube, Twitter/X, and LinkedIn.
 
----
-
-## 🌟 Key Features
-
-- **Multi-Platform Analytics Dashboard:** Tracks engagement rate distributions, audience sentiment scores, and interaction breakdowns (likes, shares, comments) across major social networks.
-- **Emotion & Sentiment Dynamics:** Evaluates the quantitative impact of primary emotions (Curiosity, Joy, Surprise, Neutral) on content virality.
-- **Live Viral Engagement Predictor:** Interactive forecasting tool simulating projected engagement rates, expected impressions yield, and likes/shares distributions.
-- **Actionable Optimization Playbooks:** Real-time recommendations guiding creators and brand managers on emotional tone, publishing schedule, and hashtag strategy.
-- **Model Validation Suite:** Random Forest Regressor metrics ($R^2$, MAE) and feature importance rankings.
+🔗 **Live Public Application:** [https://sohailahmed-bsrh-social-media-engagement-prediction-app-qyaozy.streamlit.app/](https://sohailahmed-bsrh-social-media-engagement-prediction-app-qyaozy.streamlit.app/)
 
 ---
 
-## 📊 Analytical Insights
-
-1. **Emotional Trigger:** Posts evoking **Curiosity** and **Joy** achieve an average engagement rate **32% higher** than neutral or informational posts.
-2. **Platform Performance:** TikTok and Instagram generate the highest interaction yield per 1,000 impressions, while LinkedIn displays the highest conversion on business and educational topics.
-
----
-
-## 💻 Local Setup & Execution
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/sohailahmed-bsrh/social-media-engagement-prediction.git
-   cd social-media-engagement-prediction
-   ```
-
-2. **Create a virtual environment:**
-   ```bash
-   python -m venv venv
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
-   ```
-
-3. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. **Launch the Streamlit app:**
-   ```bash
-   streamlit run app.py
-   ```
+## Key Features & Analytics Capabilities
+- **Multi-Platform**: Multi-Platform Dashboard comparing engagement velocity across social networks.
+- **Sentiment**: Sentiment & Emotion Dynamics analyzing engagement correlation with emotional tones.
+- **Live**: Live Engagement Score Predictor forecasting reach and likes from post parameters.
+- **Model**: Model Diagnostics showcasing residual distributions, R-squared, and feature weights.
+- **Content**: Content Strategy guidance recommending optimal posting windows and hashtag density.
 
 ---
 
-## 🚀 Deployment on Streamlit Community Cloud
+## Dataset & Model Specifications
 
-1. Fork or push this repository to your GitHub account (`https://github.com/sohailahmed-bsrh/social-media-engagement-prediction`).
-2. Visit [share.streamlit.io](https://share.streamlit.io/) and log in with your GitHub account.
-3. Click **New app**.
-4. Select repository: `sohailahmed-bsrh/social-media-engagement-prediction`
-5. Branch: `main`
-6. Main file path: `app.py`
-7. Click **Deploy!**
+- **Dataset Description:** Social Media Engagement dataset (10,000 posts, 28 attributes capturing platform, timing, content categories, hashtags, and sentiment).
+- **Model Architecture & Methodology:** Supervised Gradient Boosting and Random Forest regression models predicting expected impressions, shares, and engagement rates.
+- **Interface & Framework:** Built with Python, Streamlit, Plotly Express, and Scikit-Learn / Ultralytics.
 
 ---
 
-## 👤 Author
+## Local Setup & Installation
 
-**Sohail Ahmed**
-- **GitHub:** [@sohailahmed-bsrh](https://github.com/sohailahmed-bsrh)
-- **Portfolio:** [https://sohail.devsil.com](https://sohail.devsil.com)
+To run this application locally on your workstation:
+
+```bash
+# 1. Clone repository
+git clone https://github.com/sohailahmed-bsrh/social-media-engagement-prediction.git
+cd social-media-engagement-prediction
+
+# 2. Create and activate virtual environment
+python -m venv venv
+# On Windows:
+venv\Scripts\activate
+# On Linux/macOS:
+source venv/bin/activate
+
+# 3. Install dependencies
+pip install -r requirements.txt
+
+# 4. Launch Streamlit application
+streamlit run app.py
+```
+
+The application will launch in your browser at `http://localhost:8501`.
+
+---
+
+## Cloud Deployment
+
+This repository is optimized for deployment on **Streamlit Community Cloud**:
+- **Main file path:** `app.py`
+- **Branch:** `main`
+- **Python version:** 3.10+
+- **Live Deployment URL:** [https://sohailahmed-bsrh-social-media-engagement-prediction-app-qyaozy.streamlit.app/](https://sohailahmed-bsrh-social-media-engagement-prediction-app-qyaozy.streamlit.app/)
+
+---
+
+## Author & Engineering Attribution
+
+**Sohail Ahmed**  
+AI & Data Science Engineer  
+- **GitHub:** [@sohailahmed-bsrh](https://github.com/sohailahmed-bsrh)  
+- **Portfolio:** [sohailahmed.devsil.com](https://sohailahmed.devsil.com)  
+- **LinkedIn:** [sohail-ahmed-bsrh](https://linkedin.com/in/sohail-ahmed-bsrh)

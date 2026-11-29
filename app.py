@@ -13,7 +13,7 @@ from sklearn.metrics import r2_score, mean_absolute_error
 # ---------------------------------------------------------
 st.set_page_config(
     page_title="Social Media Engagement & Viral Content Predictor | Sohail Ahmed",
-    page_icon="📱",
+    page_icon=None,
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -74,7 +74,7 @@ df_raw = load_data()
 # Sidebar Navigation & Filters
 # ---------------------------------------------------------
 st.sidebar.image("https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=400&q=80", use_container_width=True)
-st.sidebar.title("📱 Social Intelligence")
+st.sidebar.title("Social Media Intelligence")
 st.sidebar.markdown("**Portfolio Project by Sohail Ahmed**")
 st.sidebar.markdown("---")
 
@@ -155,11 +155,11 @@ model, model_features, model_r2, model_mae, feature_importance_df = train_social
 # Tabs Structure
 # ---------------------------------------------------------
 tab1, tab2, tab3, tab4, tab5 = st.tabs([
-    "📊 Multi-Platform Dashboard",
-    "🎭 Sentiment & Emotion Dynamics",
-    "🚀 Viral Engagement Predictor",
-    "📈 Model Diagnostics",
-    "📖 Methodology & Documentation"
+    "Multi-Platform Dashboard",
+    "Sentiment & Emotion Dynamics",
+    "Viral Engagement Predictor",
+    "Model Diagnostics",
+    "Methodology & Documentation"
 ])
 
 # ---------------------------------------------------------
@@ -290,16 +290,16 @@ with tab3:
             st.plotly_chart(fig_g, use_container_width=True)
 
         with c_m2:
-            st.markdown(f"### 📈 Projected Impressions Yield: `{in_impr:,}` reach")
+            st.markdown(f"### Projected Impressions Yield: `{in_impr:,}` reach")
             col_k1, col_k2, col_k3 = st.columns(3)
             col_k1.metric("Est. Likes", f"{est_likes:,}")
             col_k2.metric("Est. Shares", f"{est_shares:,}")
             col_k3.metric("Est. Comments", f"{est_comments:,}")
 
             if projected_eng_rate > 5.5:
-                st.success("🔥 **High Virality Potential:** Strong emotional resonance and platform alignment.")
+                st.success("**High Virality Potential:** Strong emotional resonance and platform alignment.")
             else:
-                st.info("💡 **Optimization Tip:** Shift primary emotion toward 'Curiosity' or 'Joy' to trigger organic shares.")
+                st.info("**Optimization Tip:** Shift primary emotion toward 'Curiosity' or 'Joy' to trigger organic shares.")
 
 # ---------------------------------------------------------
 # Tab 4: Diagnostics
